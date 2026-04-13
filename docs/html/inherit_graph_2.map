@@ -1,0 +1,11 @@
+<map id="Graphe hiérarchique des classes" name="Graphe hiérarchique des classes">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,80,80,105"/>
+<area shape="rect" id="Node000001" href="$classAide.html" title="Classe représentant une fenêtre d&#39;aide pour l&#39;application." alt="" coords="171,5,222,31"/>
+<area shape="poly" id="edge3_Node000000_Node000001" title=" " alt="" coords="73,70,127,40,170,23,172,28,129,44,76,75"/>
+<area shape="rect" id="Node000002" href="$classAjoutElectronique.html" title="Classe représentant un formulaire d&#39;ajout de produit électronique." alt="" coords="128,55,265,80"/>
+<area shape="poly" id="edge4_Node000000_Node000002" title=" " alt="" coords="93,82,128,76,128,81,94,87"/>
+<area shape="rect" id="Node000003" href="$classAjoutVetement.html" title="Classe représentant un formulaire d&#39;ajout d&#39;un vêtement." alt="" coords="137,104,256,129"/>
+<area shape="poly" id="edge5_Node000000_Node000003" title=" " alt="" coords="94,98,137,105,137,110,93,103"/>
+<area shape="rect" id="Node000004" href="$classSupprimerProduit.html" title=" " alt="" coords="129,153,264,179"/>
+<area shape="poly" id="edge6_Node000000_Node000004" title=" " alt="" coords="77,110,129,138,159,151,157,156,127,143,74,115"/>
+</map>

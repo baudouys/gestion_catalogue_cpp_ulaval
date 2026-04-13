@@ -1,0 +1,18 @@
+<map id="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/ui_SupprimerProduit.h" name="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/ui_SupprimerProduit.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="151,5,393,89"/>
+<area shape="rect" id="Node000002" href="$SupprimerProduit_8cpp.html" title="Implémentation des méthodes de la classe SupprimerProduit lié au formulaire associé" alt="" coords="5,269,248,353"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,103,152,270,147,268,240,100"/>
+<area shape="rect" id="Node000003" href="$SupprimerProduit_8h.html" title="Déclaration de la classe SupprimerProduit liée au formulaire de suppression d&#39;un produit." alt="" coords="264,137,507,221"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="319,98,351,135,347,139,315,101"/>
+<area shape="poly" id="edge7_Node000003_Node000002" title=" " alt="" coords="293,230,209,272,207,267,291,225"/>
+<area shape="rect" id="Node000004" href="$Menu_8h.html" title="Déclaration de la classe Menu liée au formulaire d&#39;accueil Menu." alt="" coords="273,277,567,346"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="402,234,414,276,408,277,397,235"/>
+<area shape="rect" id="Node000008" href="$moc__SupprimerProduit_8cpp.html" title=" " alt="" coords="592,269,835,353"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="503,224,611,267,609,272,501,229"/>
+<area shape="rect" id="Node000005" href="$Menu_8cpp.html" title="Implémentation des méthodes de la classe Menu lié au formulaire associé" alt="" coords="32,401,275,485"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="340,354,238,404,236,399,338,350"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html" title="Programme principal pour lancer l&#39;affichage du formulaire principal Menu." alt="" coords="299,401,541,485"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="423,360,423,401,417,401,417,360"/>
+<area shape="rect" id="Node000007" href="$moc__Menu_8cpp.html" title=" " alt="" coords="565,401,808,485"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="502,350,604,399,602,404,500,354"/>
+</map>

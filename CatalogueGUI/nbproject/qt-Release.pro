@@ -1,0 +1,24 @@
+# This file is generated automatically. Do not edit.
+# Use project properties -> Build -> Qt -> Expert -> Custom Definitions.
+TEMPLATE = app
+DESTDIR = dist/Release/GNU-Linux
+TARGET = CatalogueGUI
+VERSION = 1.0.0
+CONFIG -= debug_and_release app_bundle lib_bundle
+CONFIG += release 
+PKGCONFIG +=
+QT = core gui widgets
+SOURCES += Aide.cpp AjoutElectronique.cpp AjoutVetement.cpp Menu.cpp SupprimerProduit.cpp main.cpp
+HEADERS += Aide.h AjoutElectronique.h AjoutVetement.h Menu.h SupprimerProduit.h
+FORMS += Aide.ui AjoutElectronique.ui AjoutVetement.ui Menu.ui SupprimerProduit.ui
+RESOURCES +=
+TRANSLATIONS +=
+OBJECTS_DIR = build/Release/GNU-Linux
+MOC_DIR = 
+RCC_DIR = 
+UI_DIR = 
+QMAKE_CC = gcc
+QMAKE_CXX = g++
+DEFINES += 
+INCLUDEPATH += 
+LIBS += 

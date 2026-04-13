@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>TP3 - Gestion catalogue avec interface:  Fichier source de /home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3-integration-travail-en-quipe-equipe14/CatalogueGUI/AjoutVetement.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">TP3 - Gestion catalogue avec interface
+   </div>
+   <div id="projectbrief">Application avec interface graphique pour gérer un catalogue de produits</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Recherche');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_43e0a1f539e00dcfa1a6bc4d4fee4fc2.html">home</a></li><li class="navelem"><a class="el" href="dir_94e68cc84d2a244008f97283e8833146.html">etudiant</a></li><li class="navelem"><a class="el" href="dir_e09682dcc41f0f3aad527ab082433147.html">Bureau</a></li><li class="navelem"><a class="el" href="dir_dbd978eba5bf79f88730fbbc2b963596.html">dossier partagé</a></li><li class="navelem"><a class="el" href="dir_beccda689e6818d1d4f12621734b1953.html">TPs</a></li><li class="navelem"><a class="el" href="dir_38abb22d09dadbcde3fe2081ae8cd173.html">TP3</a></li><li class="navelem"><a class="el" href="dir_3c42c27a8ac3f9c0dfade628b478c0a0.html">tp3-integration-travail-en-quipe-equipe14</a></li><li class="navelem"><a class="el" href="dir_2fd7a060b8007d52d4a3ad7c102988d6.html">CatalogueGUI</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">AjoutVetement.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="AjoutVetement_8cpp.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="AjoutVetement_8h.html">AjoutVetement.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QMessageBox&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// Constructeur de la classe AjoutVetement</span></div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="}">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#a85a639ea3731a988b7e0502eadedcab3">   11</a></span><a class="code hl_function" href="classAjoutVetement.html#a85a639ea3731a988b7e0502eadedcab3">AjoutVetement::AjoutVetement</a>(QWidget *parent)</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    : QDialog(parent)</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>{</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    ui.<a class="code hl_function" href="classUi__AjoutVetement.html#aeae03385d06765b787932c9713e5aae0">setupUi</a>(<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    QObject::connect(ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#a361d1b71004cea39374d81aaaf84bbff">pushButtonOk</a>, SIGNAL(clicked()), <span class="keyword">this</span>, SLOT(valider()));</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    QObject::connect(ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#a295b4a2aa86062c3b144545c0efbc78f">pushButtonAnnuler</a>, SIGNAL(clicked()), <span class="keyword">this</span>, SLOT(reject()));</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>}</div>
+</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">// Fonction pour récupérer le nom du vêtement saisi par l&#39;utilisateur.</span></div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#a0516fe667e14035e302c6d38a3c698d7">   21</a></span>QString <a class="code hl_function" href="classAjoutVetement.html#a0516fe667e14035e302c6d38a3c698d7">AjoutVetement::reqNom</a>()<span class="keyword"> const </span>{ </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordflow">return</span> ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#afabedceb48339b6a76487e9ef34fd671">lineEditNom</a>-&gt;text(); </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment">// Fonction pour récupérer le prix du vêtement saisi par l&#39;utilisateur.</span></div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#af7507c8c290517c2c7300e3e9762a258">   26</a></span><span class="keywordtype">double</span> <a class="code hl_function" href="classAjoutVetement.html#af7507c8c290517c2c7300e3e9762a258">AjoutVetement::reqPrix</a>()<span class="keyword"> const </span>{ </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#a254b67f2c9f03fb89fa576700fda496b">doubleSpinBoxPrix</a>-&gt;value(); </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment">// Fonction pour récupérer le code du vêtement saisi par l&#39;utilisateur.</span></div>
+<div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#a548f40113251036eb2ead47ef85e014e">   31</a></span>QString <a class="code hl_function" href="classAjoutVetement.html#a548f40113251036eb2ead47ef85e014e">AjoutVetement::reqCode</a>()<span class="keyword"> const </span>{ </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordflow">return</span> ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#a9e4684d69609592df46a62f02175461a">lineEditCode</a>-&gt;text(); </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment">// Fonction pour récupérer la taille du vêtement saisi par l&#39;utilisateur.</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#a6e6c6a79dd269592d75d3b26d6cb0a3c">   36</a></span>QString <a class="code hl_function" href="classAjoutVetement.html#a6e6c6a79dd269592d75d3b26d6cb0a3c">AjoutVetement::reqTaille</a>()<span class="keyword"> const </span>{ </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordflow">return</span> ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#a0e044589dd484287984bd7ab4ac9c931">comboBoxTaille</a>-&gt;currentText(); </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>}</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">// Fonction pour récupérer la couleur du vêtement saisi par l&#39;utilisateur.</span></div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classAjoutVetement.html#aa1463386f14e91f2ac1884b7f33e8342">   41</a></span>QString <a class="code hl_function" href="classAjoutVetement.html#aa1463386f14e91f2ac1884b7f33e8342">AjoutVetement::reqCouleur</a>()<span class="keyword"> const </span>{ </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">return</span> ui.<a class="code hl_variable" href="classUi__AjoutVetement.html#ab5bcba4b335d85fc70a1aa4e458f2237">lineEditCouleur</a>-&gt;text();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">// Slot appelé lors de la validation du formulaire.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keywordtype">void</span> AjoutVetement::valider()</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>{</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classAjoutVetement.html#a0516fe667e14035e302c6d38a3c698d7">reqNom</a>().isEmpty())</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        QMessageBox::warning(<span class="keyword">this</span>, <span class="stringliteral">&quot;Erreur&quot;</span>, <span class="stringliteral">&quot;Le nom ne doit pas être vide.&quot;</span>);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">return</span>; <span class="comment">// le formulaire reste ouvert</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classAjoutVetement.html#a548f40113251036eb2ead47ef85e014e">reqCode</a>().isEmpty())</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        QMessageBox::warning(<span class="keyword">this</span>, <span class="stringliteral">&quot;Erreur&quot;</span>, <span class="stringliteral">&quot;Le code ne doit pas être vide.&quot;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classAjoutVetement.html#a6e6c6a79dd269592d75d3b26d6cb0a3c">reqTaille</a>().isEmpty())</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        QMessageBox::warning(<span class="keyword">this</span>, <span class="stringliteral">&quot;Erreur&quot;</span>, <span class="stringliteral">&quot;La taille ne doit pas être vide.&quot;</span>);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    }</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classAjoutVetement.html#aa1463386f14e91f2ac1884b7f33e8342">reqCouleur</a>().isEmpty())</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        QMessageBox::warning(<span class="keyword">this</span>, <span class="stringliteral">&quot;Erreur&quot;</span>, <span class="stringliteral">&quot;La couleur ne doit pas être vide.&quot;</span>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    }</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classAjoutVetement.html#af7507c8c290517c2c7300e3e9762a258">reqPrix</a>() &lt; 0)</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        QMessageBox::warning(<span class="keyword">this</span>, <span class="stringliteral">&quot;Erreur&quot;</span>, <span class="stringliteral">&quot;Le prix doit être supérieur ou égal à 0.&quot;</span>);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="comment">// On ne ferme le formulaire que si tout est OK</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    accept();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>}</div>
+<div class="ttc" id="aAjoutVetement_8h_html"><div class="ttname"><a href="AjoutVetement_8h.html">AjoutVetement.h</a></div><div class="ttdoc">Déclaration de la classe AjoutVetement liée au formulaire d'ajout d'un produit vetement.</div></div>
+<div class="ttc" id="aclassAjoutVetement_html_a0516fe667e14035e302c6d38a3c698d7"><div class="ttname"><a href="classAjoutVetement.html#a0516fe667e14035e302c6d38a3c698d7">AjoutVetement::reqNom</a></div><div class="ttdeci">QString reqNom() const</div><div class="ttdoc">Récupère le nom du vêtement saisi par l'utilisateur.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00021">AjoutVetement.cpp:21</a></div></div>
+<div class="ttc" id="aclassAjoutVetement_html_a548f40113251036eb2ead47ef85e014e"><div class="ttname"><a href="classAjoutVetement.html#a548f40113251036eb2ead47ef85e014e">AjoutVetement::reqCode</a></div><div class="ttdeci">QString reqCode() const</div><div class="ttdoc">Récupère le nom du vêtement saisi par l'utilisateur.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00031">AjoutVetement.cpp:31</a></div></div>
+<div class="ttc" id="aclassAjoutVetement_html_a6e6c6a79dd269592d75d3b26d6cb0a3c"><div class="ttname"><a href="classAjoutVetement.html#a6e6c6a79dd269592d75d3b26d6cb0a3c">AjoutVetement::reqTaille</a></div><div class="ttdeci">QString reqTaille() const</div><div class="ttdoc">Récupère le nom du vêtement saisi par l'utilisateur.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00036">AjoutVetement.cpp:36</a></div></div>
+<div class="ttc" id="aclassAjoutVetement_html_a85a639ea3731a988b7e0502eadedcab3"><div class="ttname"><a href="classAjoutVetement.html#a85a639ea3731a988b7e0502eadedcab3">AjoutVetement::AjoutVetement</a></div><div class="ttdeci">AjoutVetement(QWidget *parent=nullptr)</div><div class="ttdoc">Constructeur de la classe AjoutVetement.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00011">AjoutVetement.cpp:11</a></div></div>
+<div class="ttc" id="aclassAjoutVetement_html_aa1463386f14e91f2ac1884b7f33e8342"><div class="ttname"><a href="classAjoutVetement.html#aa1463386f14e91f2ac1884b7f33e8342">AjoutVetement::reqCouleur</a></div><div class="ttdeci">QString reqCouleur() const</div><div class="ttdoc">Récupère le nom du vêtement saisi par l'utilisateur.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00041">AjoutVetement.cpp:41</a></div></div>
+<div class="ttc" id="aclassAjoutVetement_html_af7507c8c290517c2c7300e3e9762a258"><div class="ttname"><a href="classAjoutVetement.html#af7507c8c290517c2c7300e3e9762a258">AjoutVetement::reqPrix</a></div><div class="ttdeci">double reqPrix() const</div><div class="ttdoc">Récupère le prix du vêtement saisi par l'utilisateur.</div><div class="ttdef"><b>Definition</b> <a href="AjoutVetement_8cpp_source.html#l00026">AjoutVetement.cpp:26</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_a0e044589dd484287984bd7ab4ac9c931"><div class="ttname"><a href="classUi__AjoutVetement.html#a0e044589dd484287984bd7ab4ac9c931">Ui_AjoutVetement::comboBoxTaille</a></div><div class="ttdeci">QComboBox * comboBoxTaille</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00038">ui_AjoutVetement.h:38</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_a254b67f2c9f03fb89fa576700fda496b"><div class="ttname"><a href="classUi__AjoutVetement.html#a254b67f2c9f03fb89fa576700fda496b">Ui_AjoutVetement::doubleSpinBoxPrix</a></div><div class="ttdeci">QDoubleSpinBox * doubleSpinBoxPrix</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00035">ui_AjoutVetement.h:35</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_a295b4a2aa86062c3b144545c0efbc78f"><div class="ttname"><a href="classUi__AjoutVetement.html#a295b4a2aa86062c3b144545c0efbc78f">Ui_AjoutVetement::pushButtonAnnuler</a></div><div class="ttdeci">QPushButton * pushButtonAnnuler</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00027">ui_AjoutVetement.h:27</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_a361d1b71004cea39374d81aaaf84bbff"><div class="ttname"><a href="classUi__AjoutVetement.html#a361d1b71004cea39374d81aaaf84bbff">Ui_AjoutVetement::pushButtonOk</a></div><div class="ttdeci">QPushButton * pushButtonOk</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00026">ui_AjoutVetement.h:26</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_a9e4684d69609592df46a62f02175461a"><div class="ttname"><a href="classUi__AjoutVetement.html#a9e4684d69609592df46a62f02175461a">Ui_AjoutVetement::lineEditCode</a></div><div class="ttdeci">QLineEdit * lineEditCode</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00036">ui_AjoutVetement.h:36</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_ab5bcba4b335d85fc70a1aa4e458f2237"><div class="ttname"><a href="classUi__AjoutVetement.html#ab5bcba4b335d85fc70a1aa4e458f2237">Ui_AjoutVetement::lineEditCouleur</a></div><div class="ttdeci">QLineEdit * lineEditCouleur</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00037">ui_AjoutVetement.h:37</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_aeae03385d06765b787932c9713e5aae0"><div class="ttname"><a href="classUi__AjoutVetement.html#aeae03385d06765b787932c9713e5aae0">Ui_AjoutVetement::setupUi</a></div><div class="ttdeci">void setupUi(QDialog *AjoutVetement)</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00040">ui_AjoutVetement.h:40</a></div></div>
+<div class="ttc" id="aclassUi__AjoutVetement_html_afabedceb48339b6a76487e9ef34fd671"><div class="ttname"><a href="classUi__AjoutVetement.html#afabedceb48339b6a76487e9ef34fd671">Ui_AjoutVetement::lineEditNom</a></div><div class="ttdeci">QLineEdit * lineEditNom</div><div class="ttdef"><b>Definition</b> <a href="ui__AjoutVetement_8h_source.html#l00034">ui_AjoutVetement.h:34</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

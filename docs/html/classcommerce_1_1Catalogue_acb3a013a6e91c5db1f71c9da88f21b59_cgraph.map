@@ -1,0 +1,18 @@
+<map id="commerce::Catalogue::chargerCatalogueDepuisFichierTxt" name="commerce::Catalogue::chargerCatalogueDepuisFichierTxt">
+<area shape="rect" id="Node000001" title="Fonction pour charger un catalogue à partir d&#39;un fichier." alt="" coords="5,35,260,75"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Catalogue.html#a3205aa919c4b5434fdb7b74165e4d7ad" title="Méthode pour ajouter un produit au catalogue." alt="" coords="318,5,483,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="260,38,304,33,305,38,260,43"/>
+<area shape="rect" id="Node000004" href="$namespaceutil.html#a694c704b69cfc694c8b7ba5fd4b34772" title=" " alt="" coords="308,70,493,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="260,65,294,69,294,74,260,71"/>
+<area shape="rect" id="Node000003" href="$classcommerce_1_1Produit.html#a04ddb37036cfcc40c4a23439d77d4459" title="Méthode virtuelle pure pour cloner un objet Produit." alt="" coords="552,5,705,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="483,23,538,23,538,28,483,28"/>
+<area shape="rect" id="Node000005" href="$namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f" title=" " alt="" coords="541,70,716,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="494,80,528,80,528,85,494,85"/>
+<area shape="rect" id="Node000006" href="$namespaceutil.html#af74daee09487a2c0809c3f03620f0775" title=" " alt="" coords="764,45,943,70"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="716,70,750,66,751,72,717,75"/>
+<area shape="rect" id="Node000008" href="$namespaceutil.html#a83b21b821a4f26e46b9d9ae0a537b47b" title=" " alt="" coords="991,94,1184,119"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="716,85,977,98,977,104,716,90"/>
+<area shape="rect" id="Node000007" href="$namespaceutil.html#ad164ba69e412cf1bd0f7c61d2801f81d" title=" " alt="" coords="1023,45,1152,70"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="943,55,1009,55,1009,60,943,60"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="915,67,1013,88,1012,94,914,73"/>
+</map>

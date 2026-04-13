@@ -1,0 +1,10 @@
+<map id="util::validerCodeProduit" name="util::validerCodeProduit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,180,56"/>
+<area shape="rect" id="Node000002" href="$namespaceutil.html#af74daee09487a2c0809c3f03620f0775" title=" " alt="" coords="228,5,407,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,31,214,27,215,32,181,36"/>
+<area shape="rect" id="Node000004" href="$namespaceutil.html#a83b21b821a4f26e46b9d9ae0a537b47b" title=" " alt="" coords="455,55,648,80"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="180,45,441,59,441,64,180,51"/>
+<area shape="rect" id="Node000003" href="$namespaceutil.html#ad164ba69e412cf1bd0f7c61d2801f81d" title=" " alt="" coords="487,5,616,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="407,15,473,15,473,21,407,21"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="379,28,477,49,476,54,378,33"/>
+</map>

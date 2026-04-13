@@ -1,0 +1,5 @@
+<map id="commerce::Electronique::reqProduitFormate" name="commerce::Electronique::reqProduitFormate">
+<area shape="rect" id="Node000001" title="Méthode pour formater les informations du produit électronique." alt="" coords="5,5,185,45"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Produit.html#a7fd9b0c6a376d8b0c59a7f42b79bd911" title="Méthode virtuelle pour formater les informations du produit." alt="" coords="233,5,387,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,23,220,23,220,28,185,28"/>
+</map>

@@ -1,0 +1,29 @@
+<map id="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/AjoutElectronique.cpp" name="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/AjoutElectronique.cpp">
+<area shape="rect" id="Node000001" title="Implémentation des méthodes de la classe AjoutElectronique lié au formulaire associé" alt="" coords="706,5,949,89"/>
+<area shape="rect" id="Node000002" href="$AjoutElectronique_8h.html" title="Déclaration de la classe AjoutElectronique liée au formulaire d&#39;ajout d&#39;un produit électronique." alt="" coords="675,137,825,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="798,91,769,128,765,125,794,88"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="849,137,963,163"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="861,88,891,125,886,128,857,91"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="641,211,715,236"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="740,165,701,203,698,199,736,161"/>
+<area shape="rect" id="Node000004" href="$ui__AjoutElectronique_8h.html" title=" " alt="" coords="739,211,907,236"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="764,161,803,199,800,203,760,165"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,284,132,309"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="739,237,728,239,566,253,438,261,310,270,146,287,145,281,309,265,438,256,565,247,727,233,739,232"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="156,284,333,309"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="740,238,347,285,347,280,739,232"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="357,284,527,309"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="763,239,518,284,517,279,762,233"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="551,284,698,309"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="792,239,671,282,669,277,791,234"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="722,284,925,309"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="826,236,826,270,821,270,821,236"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="949,284,1087,309"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="856,234,974,277,973,282,854,239"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1112,284,1268,309"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="883,233,1118,279,1117,284,882,239"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1293,284,1471,309"/>
+<area shape="poly" id="edge11_Node000004_Node000012" title=" " alt="" coords="908,233,1279,280,1279,285,907,238"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1495,284,1653,309"/>
+<area shape="poly" id="edge12_Node000004_Node000013" title=" " alt="" coords="908,229,1161,250,1482,281,1481,286,1160,255,908,234"/>
+</map>

@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>TP3 - Gestion catalogue avec interface:  Fichier source de /home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3-integration-travail-en-quipe-equipe14/TP3Sources/Produit.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">TP3 - Gestion catalogue avec interface
+   </div>
+   <div id="projectbrief">Application avec interface graphique pour gérer un catalogue de produits</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Recherche');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_43e0a1f539e00dcfa1a6bc4d4fee4fc2.html">home</a></li><li class="navelem"><a class="el" href="dir_94e68cc84d2a244008f97283e8833146.html">etudiant</a></li><li class="navelem"><a class="el" href="dir_e09682dcc41f0f3aad527ab082433147.html">Bureau</a></li><li class="navelem"><a class="el" href="dir_dbd978eba5bf79f88730fbbc2b963596.html">dossier partagé</a></li><li class="navelem"><a class="el" href="dir_beccda689e6818d1d4f12621734b1953.html">TPs</a></li><li class="navelem"><a class="el" href="dir_38abb22d09dadbcde3fe2081ae8cd173.html">TP3</a></li><li class="navelem"><a class="el" href="dir_3c42c27a8ac3f9c0dfade628b478c0a0.html">tp3-integration-travail-en-quipe-equipe14</a></li><li class="navelem"><a class="el" href="dir_d7458e933770d8d37c3381155ee35176.html">TP3Sources</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">Produit.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Produit_8cpp.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="Produit_8h.html">Produit.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">using namespace </span>std;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacecommerce.html">commerce</a></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Constructeur de la classe Produit.</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="}">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a66016ae5fe61c2d6620ef412cb7f4ecd">   14</a></span><a class="code hl_function" href="classcommerce_1_1Produit.html#a66016ae5fe61c2d6620ef412cb7f4ecd">Produit::Produit</a>(<span class="keyword">const</span> <span class="keywordtype">string</span>&amp; p_description,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>                 <span class="keywordtype">double</span> p_prix,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>                 <span class="keyword">const</span> <span class="keywordtype">string</span>&amp; p_code)</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    : m_description(p_description),</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>      m_prix(p_prix),</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>      m_code(p_code)</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>{</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_define" href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a>(!p_description.empty());</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_define" href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a>(p_prix &gt;= 0);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_define" href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a>(<a class="code hl_function" href="namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f">util::validerCodeProduit</a>(p_code, p_description, p_prix));</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    verifieInvariant();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
+</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment">// Accesseur pour l&#39;attribut m_description.</span></div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a2e025623d404fe1f749b4242f560accb">   29</a></span><span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classcommerce_1_1Produit.html#a2e025623d404fe1f749b4242f560accb">Produit::reqDescription</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">return</span> m_description;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment">// Accesseur pour l&#39;attribut m_prix.</span></div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a380d3c93962ac8444e40aca8131cc138">   34</a></span><span class="keywordtype">double</span> <a class="code hl_function" href="classcommerce_1_1Produit.html#a380d3c93962ac8444e40aca8131cc138">Produit::reqPrix</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">return</span> m_prix;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">// Accesseur pour l&#39;attribut m_code.</span></div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a849599724ebd209538940be8d5f28c84">   39</a></span><span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classcommerce_1_1Produit.html#a849599724ebd209538940be8d5f28c84">Produit::reqCode</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordflow">return</span> m_code;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>
+</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">// Mutateur pour l&#39;attribut m_prix.</span></div>
+<div class="foldopen" id="foldopen00044" data-start="{" data-end="}">
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a9af5d619bdbbb034c3050fd77e371ca2">   44</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classcommerce_1_1Produit.html#a9af5d619bdbbb034c3050fd77e371ca2">Produit::asgPrix</a>(<span class="keywordtype">double</span> p_prix)</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>{</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_define" href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a>(p_prix &gt;= 0);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_define" href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a>(<a class="code hl_function" href="namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f">util::validerCodeProduit</a>(m_code, m_description, p_prix));</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    m_prix = p_prix;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_define" href="ContratException_8h.html#a438b75c0c77a1ce8d1e914f9f04ea548">POSTCONDITION</a>(m_prix == p_prix);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    verifieInvariant();</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment">// Opérateur de comparaison d&#39;égalité entre deux objets Produit.</span></div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a95727011f06189fdb955863c15d7368a">   56</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classcommerce_1_1Produit.html#a95727011f06189fdb955863c15d7368a">Produit::operator==</a>(<span class="keyword">const</span> <a class="code hl_class" href="classcommerce_1_1Produit.html">Produit</a>&amp; p_autre)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">return</span> m_description == p_autre.m_description &amp;&amp;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>           m_prix == p_autre.m_prix &amp;&amp;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>           m_code == p_autre.m_code;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">// Méthode virtuelle pour formater les informations du produit.</span></div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classcommerce_1_1Produit.html#a7fd9b0c6a376d8b0c59a7f42b79bd911">   64</a></span><span class="keywordtype">string</span> <a class="code hl_function" href="classcommerce_1_1Produit.html#a7fd9b0c6a376d8b0c59a7f42b79bd911">Produit::reqProduitFormate</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    ostringstream os;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    os &lt;&lt; m_description &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    os &lt;&lt; m_prix &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    os &lt;&lt; m_code;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordflow">return</span> os.str();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>}</div>
+</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment">// Méthode pour vérifier les invariants de la classe Produit.</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="keywordtype">void</span> Produit::verifieInvariant()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_define" href="ContratException_8h.html#a08f80155f47e05681c2b9bb9c5f6fffe">INVARIANT</a>(!m_description.empty());</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_define" href="ContratException_8h.html#a08f80155f47e05681c2b9bb9c5f6fffe">INVARIANT</a>(m_prix &gt;= 0);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_define" href="ContratException_8h.html#a08f80155f47e05681c2b9bb9c5f6fffe">INVARIANT</a>(<a class="code hl_function" href="namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f">util::validerCodeProduit</a>(m_code, m_description, m_prix));</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>} <span class="comment">// namespace commerce</span></div>
+<div class="ttc" id="aContratException_8h_html_a08f80155f47e05681c2b9bb9c5f6fffe"><div class="ttname"><a href="ContratException_8h.html#a08f80155f47e05681c2b9bb9c5f6fffe">INVARIANT</a></div><div class="ttdeci">#define INVARIANT(f)</div><div class="ttdef"><b>Definition</b> <a href="ContratException_8h_source.html#l00122">ContratException.h:122</a></div></div>
+<div class="ttc" id="aContratException_8h_html_a438b75c0c77a1ce8d1e914f9f04ea548"><div class="ttname"><a href="ContratException_8h.html#a438b75c0c77a1ce8d1e914f9f04ea548">POSTCONDITION</a></div><div class="ttdeci">#define POSTCONDITION(f)</div><div class="ttdef"><b>Definition</b> <a href="ContratException_8h_source.html#l00120">ContratException.h:120</a></div></div>
+<div class="ttc" id="aContratException_8h_html_acb3361bd87fc697a57b7286a9998c106"><div class="ttname"><a href="ContratException_8h.html#acb3361bd87fc697a57b7286a9998c106">PRECONDITION</a></div><div class="ttdeci">#define PRECONDITION(f)</div><div class="ttdef"><b>Definition</b> <a href="ContratException_8h_source.html#l00118">ContratException.h:118</a></div></div>
+<div class="ttc" id="aProduit_8h_html"><div class="ttname"><a href="Produit_8h.html">Produit.h</a></div><div class="ttdoc">Déclaration de la classe Produit et de ses méthodes.</div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html"><div class="ttname"><a href="classcommerce_1_1Produit.html">commerce::Produit</a></div><div class="ttdoc">Classe abstraite représentant un produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8h_source.html#l00024">Produit.h:24</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a2e025623d404fe1f749b4242f560accb"><div class="ttname"><a href="classcommerce_1_1Produit.html#a2e025623d404fe1f749b4242f560accb">commerce::Produit::reqDescription</a></div><div class="ttdeci">const std::string &amp; reqDescription() const</div><div class="ttdoc">Accesseur pour la description du produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00029">Produit.cpp:29</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a380d3c93962ac8444e40aca8131cc138"><div class="ttname"><a href="classcommerce_1_1Produit.html#a380d3c93962ac8444e40aca8131cc138">commerce::Produit::reqPrix</a></div><div class="ttdeci">double reqPrix() const</div><div class="ttdoc">Accesseur pour le prix du produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00034">Produit.cpp:34</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a66016ae5fe61c2d6620ef412cb7f4ecd"><div class="ttname"><a href="classcommerce_1_1Produit.html#a66016ae5fe61c2d6620ef412cb7f4ecd">commerce::Produit::Produit</a></div><div class="ttdeci">Produit(const std::string &amp;p_description, double p_prix, const std::string &amp;p_code)</div><div class="ttdoc">Constructeur de la classe Produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00014">Produit.cpp:14</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a7fd9b0c6a376d8b0c59a7f42b79bd911"><div class="ttname"><a href="classcommerce_1_1Produit.html#a7fd9b0c6a376d8b0c59a7f42b79bd911">commerce::Produit::reqProduitFormate</a></div><div class="ttdeci">virtual std::string reqProduitFormate() const</div><div class="ttdoc">Méthode virtuelle pour formater les informations du produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00064">Produit.cpp:64</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a849599724ebd209538940be8d5f28c84"><div class="ttname"><a href="classcommerce_1_1Produit.html#a849599724ebd209538940be8d5f28c84">commerce::Produit::reqCode</a></div><div class="ttdeci">const std::string &amp; reqCode() const</div><div class="ttdoc">Accesseur pour le code du produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00039">Produit.cpp:39</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a95727011f06189fdb955863c15d7368a"><div class="ttname"><a href="classcommerce_1_1Produit.html#a95727011f06189fdb955863c15d7368a">commerce::Produit::operator==</a></div><div class="ttdeci">bool operator==(const Produit &amp;p_autre) const</div><div class="ttdoc">Opérateur de comparaison d'égalité entre deux objets Produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00056">Produit.cpp:56</a></div></div>
+<div class="ttc" id="aclasscommerce_1_1Produit_html_a9af5d619bdbbb034c3050fd77e371ca2"><div class="ttname"><a href="classcommerce_1_1Produit.html#a9af5d619bdbbb034c3050fd77e371ca2">commerce::Produit::asgPrix</a></div><div class="ttdeci">void asgPrix(double p_prix)</div><div class="ttdoc">Mutateur pour le prix du produit.</div><div class="ttdef"><b>Definition</b> <a href="Produit_8cpp_source.html#l00044">Produit.cpp:44</a></div></div>
+<div class="ttc" id="anamespacecommerce_html"><div class="ttname"><a href="namespacecommerce.html">commerce</a></div><div class="ttdef"><b>Definition</b> <a href="Catalogue_8cpp_source.html#l00012">Catalogue.cpp:13</a></div></div>
+<div class="ttc" id="anamespaceutil_html_ac82cde38cac4ca750948a44afcd28f5f"><div class="ttname"><a href="namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f">util::validerCodeProduit</a></div><div class="ttdeci">bool validerCodeProduit(const string &amp;p_code, const string &amp;p_nom, double p_prix)</div><div class="ttdef"><b>Definition</b> <a href="validationFormat_8cpp_source.html#l00056">validationFormat.cpp:56</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<map id="commerce::ProduitException" name="commerce::ProduitException">
+<area shape="rect" id="Node000001" title="Exception de base pour les erreurs liées aux produits." alt="" coords="160,79,369,104"/>
+<area shape="rect" id="Node000003" href="$classcommerce_1_1ProduitAbsentException.html" title="Exception lancée lorsqu&#39;on supprime un produit absent du catalogue." alt="" coords="5,159,260,185"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,113,154,161,151,157,232,109"/>
+<area shape="rect" id="Node000004" href="$classcommerce_1_1ProduitDejaPresentException.html" title="Exception lancée lors d&#39;un ajout d&#39;un produit déjà présent." alt="" coords="285,152,509,192"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="297,109,366,150,363,154,295,114"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="195,5,334,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,44,267,79,262,79,262,44"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="commerce::Catalogue::ajouterProduit" name="commerce::Catalogue::ajouterProduit">
+<area shape="rect" id="Node000001" title="Méthode pour ajouter un produit au catalogue." alt="" coords="5,5,171,45"/>
+<area shape="rect" id="Node000002" href="$classcommerce_1_1Produit.html#a04ddb37036cfcc40c4a23439d77d4459" title="Méthode virtuelle pure pour cloner un objet Produit." alt="" coords="219,5,372,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,23,205,23,205,28,171,28"/>
+</map>

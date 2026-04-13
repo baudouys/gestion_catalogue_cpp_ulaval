@@ -1,0 +1,24 @@
+<map id="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/TP3Sources/Electronique.h" name="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/TP3Sources/Electronique.h">
+<area shape="rect" id="Node000001" title="Déclaration de la classe Electronique et de ses méthodes." alt="" coords="663,5,891,89"/>
+<area shape="rect" id="Node000002" href="$Catalogue_8h.html" title="Déclaration de la classe Catalogue et de ses méthodes." alt="" coords="538,137,766,221"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="730,101,694,139,690,135,726,98"/>
+<area shape="rect" id="Node000011" href="$Electronique_8cpp.html" title="Implémentation des méthodes de la classe Electronique." alt="" coords="790,137,1018,221"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="829,98,866,135,862,139,825,101"/>
+<area shape="rect" id="Node000003" href="$Menu_8h.html" title="Déclaration de la classe Menu liée au formulaire d&#39;accueil Menu." alt="" coords="246,409,541,478"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="571,231,520,271,489,306,460,343,415,410,410,407,455,339,485,302,517,267,568,227"/>
+<area shape="rect" id="Node000007" href="$SupprimerProduit_8h.html" title="Déclaration de la classe SupprimerProduit liée au formulaire de suppression d&#39;un produit." alt="" coords="531,269,773,353"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="655,235,655,269,649,269,649,235"/>
+<area shape="rect" id="Node000010" href="$Catalogue_8cpp.html" title="Implémentation des méthodes de la classe Catalogue." alt="" coords="798,269,1026,353"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="747,225,831,267,829,272,745,230"/>
+<area shape="rect" id="Node000004" href="$Menu_8cpp.html" title="Implémentation des méthodes de la classe Menu lié au formulaire associé" alt="" coords="5,533,248,617"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="313,486,212,536,209,531,311,482"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title="Programme principal pour lancer l&#39;affichage du formulaire principal Menu." alt="" coords="272,533,515,617"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="396,492,396,533,391,533,391,492"/>
+<area shape="rect" id="Node000006" href="$moc__Menu_8cpp.html" title=" " alt="" coords="539,533,781,617"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="476,482,577,531,575,536,473,486"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="559,362,461,411,459,406,557,357"/>
+<area shape="rect" id="Node000008" href="$SupprimerProduit_8cpp.html" title="Implémentation des méthodes de la classe SupprimerProduit lié au formulaire associé" alt="" coords="565,401,808,485"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="669,366,678,400,673,402,664,367"/>
+<area shape="rect" id="Node000009" href="$moc__SupprimerProduit_8cpp.html" title=" " alt="" coords="832,401,1075,485"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="761,356,859,399,857,404,759,361"/>
+</map>

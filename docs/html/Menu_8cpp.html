@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>TP3 - Gestion catalogue avec interface: Référence du fichier /home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3-integration-travail-en-quipe-equipe14/CatalogueGUI/Menu.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">TP3 - Gestion catalogue avec interface
+   </div>
+   <div id="projectbrief">Application avec interface graphique pour gérer un catalogue de produits</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Recherche');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_43e0a1f539e00dcfa1a6bc4d4fee4fc2.html">home</a></li><li class="navelem"><a class="el" href="dir_94e68cc84d2a244008f97283e8833146.html">etudiant</a></li><li class="navelem"><a class="el" href="dir_e09682dcc41f0f3aad527ab082433147.html">Bureau</a></li><li class="navelem"><a class="el" href="dir_dbd978eba5bf79f88730fbbc2b963596.html">dossier partagé</a></li><li class="navelem"><a class="el" href="dir_beccda689e6818d1d4f12621734b1953.html">TPs</a></li><li class="navelem"><a class="el" href="dir_38abb22d09dadbcde3fe2081ae8cd173.html">TP3</a></li><li class="navelem"><a class="el" href="dir_3c42c27a8ac3f9c0dfade628b478c0a0.html">tp3-integration-travail-en-quipe-equipe14</a></li><li class="navelem"><a class="el" href="dir_2fd7a060b8007d52d4a3ad7c102988d6.html">CatalogueGUI</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">Référence du fichier Menu.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implémentation des méthodes de la classe <a class="el" href="classMenu.html" title="Classe principale représentant l&#39;interface graphique de l&#39;application de gestion de catalogue.">Menu</a> lié au formulaire associé  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="Menu_8h_source.html">Menu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ui__Menu_8h_source.html">ui_Menu.h</a>&quot;</code><br />
+<code>#include &lt;QMessageBox&gt;</code><br />
+<code>#include &lt;QFileDialog&gt;</code><br />
+<code>#include &lt;QInputDialog&gt;</code><br />
+<code>#include &lt;QMenu&gt;</code><br />
+<code>#include &lt;QAction&gt;</code><br />
+<code>#include &lt;QCursor&gt;</code><br />
+<code>#include &lt;QDate&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de Menu.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="Menu_8cpp__incl.png" border="0" usemap="#a_2home_2etudiant_2Bureau_2dossier_01partag_xC3_xA9_2TPs_2TP3_2tp3-integration-travail-en-quipe-equipe14_2CatalogueGUI_2Menu_8cpp" alt=""/></div>
+<map name="a_2home_2etudiant_2Bureau_2dossier_01partag_xC3_xA9_2TPs_2TP3_2tp3-integration-travail-en-quipe-equipe14_2CatalogueGUI_2Menu_8cpp" id="a_2home_2etudiant_2Bureau_2dossier_01partag_xC3_xA9_2TPs_2TP3_2tp3-integration-travail-en-quipe-equipe14_2CatalogueGUI_2Menu_8cpp">
+<area shape="rect" title="Implémentation des méthodes de la classe Menu lié au formulaire associé" alt="" coords="2409,5,2652,89"/>
+<area shape="rect" href="Menu_8h.html" title="Déclaration de la classe Menu liée au formulaire d&#39;accueil Menu." alt="" coords="1581,137,1651,163"/>
+<area shape="poly" title=" " alt="" coords="2409,65,1665,146,1664,141,2409,59"/>
+<area shape="rect" href="ui__Menu_8h.html" title=" " alt="" coords="2183,284,2273,309"/>
+<area shape="poly" title=" " alt="" coords="2410,69,2347,81,2286,97,2236,117,2218,127,2206,139,2198,154,2193,171,2194,207,2204,241,2217,271,2212,273,2199,243,2189,207,2188,170,2193,152,2202,136,2215,123,2234,112,2284,92,2345,76,2409,63"/>
+<area shape="rect" title=" " alt="" coords="2216,137,2331,163"/>
+<area shape="poly" title=" " alt="" coords="2427,92,2316,135,2314,130,2425,87"/>
+<area shape="rect" title=" " alt="" coords="2355,137,2453,163"/>
+<area shape="poly" title=" " alt="" coords="2481,91,2431,131,2427,127,2477,87"/>
+<area shape="rect" title=" " alt="" coords="2477,137,2584,163"/>
+<area shape="poly" title=" " alt="" coords="2533,89,2533,124,2528,124,2528,89"/>
+<area shape="rect" title=" " alt="" coords="2609,137,2677,163"/>
+<area shape="poly" title=" " alt="" coords="2578,87,2622,126,2618,130,2574,91"/>
+<area shape="rect" title=" " alt="" coords="2701,137,2774,163"/>
+<area shape="poly" title=" " alt="" coords="2616,87,2702,129,2700,134,2614,92"/>
+<area shape="rect" title=" " alt="" coords="2799,137,2873,163"/>
+<area shape="poly" title=" " alt="" coords="2653,86,2789,131,2788,136,2651,91"/>
+<area shape="rect" title=" " alt="" coords="2898,137,2961,163"/>
+<area shape="poly" title=" " alt="" coords="2653,76,2885,135,2884,140,2652,81"/>
+<area shape="rect" title=" " alt="" coords="1935,211,2051,236"/>
+<area shape="poly" title=" " alt="" coords="1652,155,1922,206,1921,211,1651,161"/>
+<area shape="rect" href="Catalogue_8h.html" title="Déclaration de la classe Catalogue et de ses méthodes." alt="" coords="707,284,807,309"/>
+<area shape="poly" title=" " alt="" coords="1581,160,822,287,821,282,1580,155"/>
+<area shape="rect" href="ContratException_8h.html" title="Hiérarchie de classe pour la gestion des erreurs par la théorie du contrat." alt="" coords="173,504,320,529"/>
+<area shape="poly" title=" " alt="" coords="1580,154,1275,156,1053,162,816,173,590,190,399,216,324,232,267,251,231,272,222,284,219,296,219,371,226,436,241,490,236,492,221,437,213,371,213,295,217,281,227,268,265,246,323,227,398,210,590,185,816,167,1053,157,1275,151,1580,148"/>
+<area shape="rect" href="Date_8h.html" title="Fichier qui contient l&#39;interface de la classe Date qui sert au maintien et à la manipulation des date..." alt="" coords="254,357,319,383"/>
+<area shape="poly" title=" " alt="" coords="1581,158,1389,180,1131,213,913,247,695,287,514,321,334,360,334,360,332,355,333,355,513,316,694,281,912,242,1130,208,1388,174,1580,152"/>
+<area shape="rect" href="AjoutVetement_8h.html" title="Déclaration de la classe AjoutVetement liée au formulaire d&#39;ajout d&#39;un produit vetement." alt="" coords="1468,211,1599,236"/>
+<area shape="poly" title=" " alt="" coords="1604,165,1559,204,1556,199,1601,161"/>
+<area shape="rect" href="AjoutElectronique_8h.html" title="Déclaration de la classe AjoutElectronique liée au formulaire d&#39;ajout d&#39;un produit électronique." alt="" coords="1623,211,1772,236"/>
+<area shape="poly" title=" " alt="" coords="1631,161,1676,200,1672,204,1627,165"/>
+<area shape="rect" href="Aide_8h.html" title="Déclaration de la classe Aide liée au formulaire d&#39;aide." alt="" coords="1797,211,1859,236"/>
+<area shape="poly" title=" " alt="" coords="1651,160,1785,205,1783,210,1649,165"/>
+<area shape="rect" href="SupprimerProduit_8h.html" title="Déclaration de la classe SupprimerProduit liée au formulaire de suppression d&#39;un produit." alt="" coords="1297,211,1444,236"/>
+<area shape="poly" title=" " alt="" coords="1581,164,1424,209,1423,204,1580,159"/>
+<area shape="poly" title=" " alt="" coords="1652,154,1752,174,1813,189,1873,208,1899,221,1925,234,1989,252,2055,267,2170,286,2169,291,2054,272,1988,257,1923,238,1897,226,1871,213,1812,195,1751,179,1651,160"/>
+<area shape="rect" title=" " alt="" coords="404,577,463,603"/>
+<area shape="poly" title=" " alt="" coords="708,306,624,324,578,339,535,360,494,388,467,418,450,455,439,504,435,564,429,563,433,504,445,453,463,415,490,384,532,355,576,334,622,318,707,301"/>
+<area shape="rect" title=" " alt="" coords="1182,577,1245,603"/>
+<area shape="poly" title=" " alt="" coords="808,303,886,321,929,336,969,355,1042,405,1108,464,1161,520,1198,564,1194,568,1157,524,1104,468,1039,409,967,360,927,341,885,326,807,308"/>
+<area shape="rect" title=" " alt="" coords="664,504,741,529"/>
+<area shape="poly" title=" " alt="" coords="756,311,743,358,711,491,706,490,737,357,751,309"/>
+<area shape="rect" title=" " alt="" coords="701,577,776,603"/>
+<area shape="poly" title=" " alt="" coords="798,307,834,326,851,339,863,356,873,365,886,372,899,379,911,390,915,408,910,435,893,475,861,531,849,542,830,554,784,575,782,570,828,549,846,538,857,528,889,473,905,434,910,408,906,393,896,383,883,377,870,369,859,359,847,343,831,330,795,312"/>
+<area shape="rect" href="Produit_8h.html" title="Déclaration de la classe Produit et de ses méthodes." alt="" coords="496,431,576,456"/>
+<area shape="poly" title=" " alt="" coords="707,301,669,305,627,315,586,332,553,359,544,372,539,387,536,417,531,417,534,386,539,370,549,356,584,328,625,310,668,300,707,295"/>
+<area shape="rect" href="validationFormat_8h.html" title=" " alt="" coords="955,504,1101,529"/>
+<area shape="poly" title=" " alt="" coords="808,302,873,320,907,335,938,355,968,387,992,423,1023,490,1018,492,988,426,964,390,934,359,904,340,871,325,807,307"/>
+<area shape="rect" href="Electronique_8h.html" title="Déclaration de la classe Electronique et de ses méthodes." alt="" coords="563,357,677,383"/>
+<area shape="poly" title=" " alt="" coords="736,312,656,353,653,349,734,307"/>
+<area shape="rect" href="Vetement_8h.html" title="Déclaration de la classe Vetement et de ses méthodes." alt="" coords="753,357,850,383"/>
+<area shape="poly" title=" " alt="" coords="767,308,789,344,785,347,762,311"/>
+<area shape="poly" title=" " alt="" coords="707,307,543,328,339,360,333,361,332,356,338,355,542,323,707,301"/>
+<area shape="rect" href="ProduitException_8h.html" title="Déclaration des classes ProduitException, ProduitAbsentException et ProduitDejaPresentException." alt="" coords="5,504,149,529"/>
+<area shape="poly" title=" " alt="" coords="707,304,563,321,476,337,390,360,268,419,112,500,110,495,266,414,388,355,475,332,562,315,706,299"/>
+<area shape="poly" title=" " alt="" coords="530,458,480,531,452,568,448,565,475,528,526,455"/>
+<area shape="poly" title=" " alt="" coords="564,454,664,496,662,501,562,458"/>
+<area shape="poly" title=" " alt="" coords="544,455,564,490,579,510,596,527,642,555,689,573,687,578,640,560,593,531,575,513,559,493,539,457"/>
+<area shape="poly" title=" " alt="" coords="496,457,307,503,306,498,495,452"/>
+<area shape="poly" title=" " alt="" coords="577,448,942,500,941,506,576,453"/>
+<area shape="poly" title=" " alt="" coords="278,527,392,570,390,575,276,532"/>
+<area shape="rect" title=" " alt="" coords="119,577,206,603"/>
+<area shape="poly" title=" " alt="" coords="235,531,189,570,185,566,231,527"/>
+<area shape="poly" title=" " alt="" coords="955,529,477,586,477,581,955,524"/>
+<area shape="poly" title=" " alt="" coords="1059,527,1171,570,1170,575,1057,532"/>
+<area shape="poly" title=" " alt="" coords="982,532,790,579,789,574,981,527"/>
+<area shape="rect" title=" " alt="" coords="891,577,971,603"/>
+<area shape="poly" title=" " alt="" coords="1014,532,959,571,956,567,1011,527"/>
+<area shape="rect" title=" " alt="" coords="995,577,1061,603"/>
+<area shape="poly" title=" " alt="" coords="1031,530,1031,564,1025,564,1025,530"/>
+<area shape="rect" title=" " alt="" coords="1085,577,1158,603"/>
+<area shape="poly" title=" " alt="" coords="1045,527,1097,567,1094,571,1041,531"/>
+<area shape="rect" title=" " alt="" coords="801,577,866,603"/>
+<area shape="poly" title=" " alt="" coords="998,532,879,575,877,570,996,527"/>
+<area shape="poly" title=" " alt="" coords="569,385,525,403,504,416,486,432,465,464,451,499,438,564,432,563,446,498,460,461,482,429,501,412,523,398,567,380"/>
+<area shape="poly" title=" " alt="" coords="629,382,692,491,687,493,624,384"/>
+<area shape="poly" title=" " alt="" coords="622,383,626,448,636,489,654,528,676,551,702,569,699,573,672,555,650,531,631,491,621,449,617,383"/>
+<area shape="poly" title=" " alt="" coords="608,385,562,424,559,419,605,381"/>
+<area shape="poly" title=" " alt="" coords="804,383,803,413,796,453,782,495,770,515,755,531,734,544,705,555,629,572,547,583,476,589,476,583,546,577,628,567,703,550,732,540,752,527,766,511,777,493,791,452,798,412,799,383"/>
+<area shape="poly" title=" " alt="" coords="795,385,721,494,716,491,791,382"/>
+<area shape="poly" title=" " alt="" coords="812,381,826,403,837,430,849,481,848,504,837,531,815,556,787,574,784,570,811,552,832,528,843,503,844,482,832,431,821,405,808,384"/>
+<area shape="poly" title=" " alt="" coords="759,385,590,430,589,425,758,380"/>
+<area shape="poly" title=" " alt="" coords="296,382,392,528,418,565,414,568,387,531,292,384"/>
+<area shape="poly" title=" " alt="" coords="135,527,391,578,390,583,134,532"/>
+<area shape="poly" title=" " alt="" coords="93,527,140,566,137,571,89,531"/>
+<area shape="rect" title=" " alt="" coords="1612,284,1687,309"/>
+<area shape="poly" title=" " alt="" coords="1553,234,1620,274,1617,279,1551,238"/>
+<area shape="rect" href="ui__AjoutVetement_8h.html" title=" " alt="" coords="1246,284,1397,309"/>
+<area shape="poly" title=" " alt="" coords="1500,239,1369,282,1368,277,1498,233"/>
+<area shape="rect" title=" " alt="" coords="1995,357,2122,383"/>
+<area shape="poly" title=" " alt="" coords="1397,305,1408,307,1568,321,1693,330,1820,339,1982,355,1981,360,1819,344,1693,335,1567,327,1408,312,1397,311"/>
+<area shape="rect" title=" " alt="" coords="1590,357,1767,383"/>
+<area shape="poly" title=" " alt="" coords="1379,307,1608,352,1607,357,1378,312"/>
+<area shape="rect" title=" " alt="" coords="1057,357,1231,383"/>
+<area shape="poly" title=" " alt="" coords="1294,312,1186,355,1184,350,1292,307"/>
+<area shape="rect" title=" " alt="" coords="1256,357,1403,383"/>
+<area shape="poly" title=" " alt="" coords="1325,309,1329,344,1324,344,1320,310"/>
+<area shape="rect" title=" " alt="" coords="1427,357,1565,383"/>
+<area shape="poly" title=" " alt="" coords="1350,307,1456,350,1454,354,1348,312"/>
+<area shape="rect" title=" " alt="" coords="1792,357,1971,383"/>
+<area shape="poly" title=" " alt="" coords="1397,305,1408,307,1778,353,1778,359,1408,312,1397,311"/>
+<area shape="poly" title=" " alt="" coords="1692,238,1667,274,1662,271,1687,235"/>
+<area shape="rect" href="ui__AjoutElectronique_8h.html" title=" " alt="" coords="1711,284,1879,309"/>
+<area shape="poly" title=" " alt="" coords="1715,234,1769,273,1766,278,1711,238"/>
+<area shape="poly" title=" " alt="" coords="1838,307,2003,351,2002,356,1836,312"/>
+<area shape="poly" title=" " alt="" coords="1777,312,1711,352,1708,348,1775,307"/>
+<area shape="poly" title=" " alt="" coords="1720,312,1417,358,1416,353,1720,307"/>
+<area shape="poly" title=" " alt="" coords="1747,312,1558,357,1557,351,1746,307"/>
+<area shape="poly" title=" " alt="" coords="1810,307,1858,346,1855,351,1807,311"/>
+<area shape="poly" title=" " alt="" coords="1800,239,1692,281,1690,276,1798,234"/>
+<area shape="rect" href="ui__Aide_8h.html" title=" " alt="" coords="1903,284,1985,309"/>
+<area shape="poly" title=" " alt="" coords="1848,234,1915,274,1912,279,1845,238"/>
+<area shape="poly" title=" " alt="" coords="1964,307,2030,348,2027,352,1961,312"/>
+<area shape="poly" title=" " alt="" coords="1903,312,1735,356,1734,351,1902,306"/>
+<area shape="poly" title=" " alt="" coords="1903,310,1891,312,1760,330,1656,339,1551,347,1417,360,1416,355,1551,341,1656,334,1759,324,1890,307,1902,305"/>
+<area shape="poly" title=" " alt="" coords="1936,311,1903,349,1899,345,1932,308"/>
+<area shape="poly" title=" " alt="" coords="1298,236,821,291,821,285,1297,230"/>
+<area shape="poly" title=" " alt="" coords="1416,233,1600,280,1598,285,1415,239"/>
+<area shape="rect" href="ui__SupprimerProduit_8h.html" title=" " alt="" coords="1421,284,1587,309"/>
+<area shape="poly" title=" " alt="" coords="1393,234,1471,275,1469,280,1391,238"/>
+<area shape="poly" title=" " alt="" coords="1588,305,1982,355,1981,360,1587,311"/>
+<area shape="poly" title=" " alt="" coords="1533,307,1638,350,1636,354,1531,312"/>
+<area shape="poly" title=" " alt="" coords="1477,312,1372,354,1370,350,1475,307"/>
+<area shape="poly" title=" " alt="" coords="1505,310,1501,344,1496,344,1500,309"/>
+<area shape="poly" title=" " alt="" coords="1565,307,1807,352,1806,357,1564,312"/>
+<area shape="poly" title=" " alt="" coords="2202,312,2100,354,2098,349,2200,307"/>
+<area shape="poly" title=" " alt="" coords="2183,306,1781,358,1780,353,2183,301"/>
+<area shape="poly" title=" " alt="" coords="2183,304,1931,325,1579,360,1579,355,1930,320,2183,299"/>
+<area shape="poly" title=" " alt="" coords="2184,310,1951,357,1950,352,2183,305"/>
+<area shape="rect" title=" " alt="" coords="2879,357,3025,383"/>
+<area shape="poly" title=" " alt="" coords="2273,299,2521,320,2866,354,2865,360,2521,325,2272,304"/>
+<area shape="rect" title=" " alt="" coords="3049,357,3237,383"/>
+<area shape="poly" title=" " alt="" coords="2273,298,2587,319,3035,355,3035,360,2587,324,2273,303"/>
+<area shape="rect" title=" " alt="" coords="3261,357,3401,383"/>
+<area shape="poly" title=" " alt="" coords="2273,297,2669,313,2952,330,3247,355,3247,360,2952,336,2668,319,2273,302"/>
+<area shape="rect" title=" " alt="" coords="2147,357,2309,383"/>
+<area shape="poly" title=" " alt="" coords="2231,310,2231,344,2225,344,2225,310"/>
+<area shape="rect" title=" " alt="" coords="2334,357,2501,383"/>
+<area shape="poly" title=" " alt="" coords="2259,307,2374,350,2373,355,2257,312"/>
+<area shape="rect" title=" " alt="" coords="2525,357,2681,383"/>
+<area shape="poly" title=" " alt="" coords="2273,304,2530,352,2529,357,2272,309"/>
+<area shape="rect" title=" " alt="" coords="2705,357,2855,383"/>
+<area shape="poly" title=" " alt="" coords="2273,301,2691,354,2690,360,2273,306"/>
+</map>
+</div>
+</div>
+<p><a href="Menu_8cpp_source.html">Aller au code source de ce fichier.</a></p>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Implémentation des méthodes de la classe <a class="el" href="classMenu.html" title="Classe principale représentant l&#39;interface graphique de l&#39;application de gestion de catalogue.">Menu</a> lié au formulaire associé </p>
+<dl class="section author"><dt>Auteur</dt><dd>Equipe 14 (Mathilde Barrois &amp; Benjamin Audouys) </dd></dl>
+
+<p class="definition">Définition dans le fichier <a class="el" href="Menu_8cpp_source.html">Menu.cpp</a>.</p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

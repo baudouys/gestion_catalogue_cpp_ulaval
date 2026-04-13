@@ -1,0 +1,12 @@
+<map id="commerce::Produit::Produit" name="commerce::Produit::Produit">
+<area shape="rect" id="Node000001" title="Constructeur de la classe Produit." alt="" coords="5,23,159,63"/>
+<area shape="rect" id="Node000002" href="$namespaceutil.html#ac82cde38cac4ca750948a44afcd28f5f" title=" " alt="" coords="207,31,381,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,41,193,41,193,46,159,46"/>
+<area shape="rect" id="Node000003" href="$namespaceutil.html#af74daee09487a2c0809c3f03620f0775" title=" " alt="" coords="429,5,608,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="381,31,416,27,416,32,382,36"/>
+<area shape="rect" id="Node000005" href="$namespaceutil.html#a83b21b821a4f26e46b9d9ae0a537b47b" title=" " alt="" coords="656,55,849,80"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="382,45,642,59,642,64,381,51"/>
+<area shape="rect" id="Node000004" href="$namespaceutil.html#ad164ba69e412cf1bd0f7c61d2801f81d" title=" " alt="" coords="688,5,817,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="608,15,674,15,674,21,608,21"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="580,28,679,49,678,54,579,33"/>
+</map>

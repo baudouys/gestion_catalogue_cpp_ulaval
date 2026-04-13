@@ -1,0 +1,17 @@
+<map id="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/ui_AjoutElectronique.h" name="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/CatalogueGUI/ui_AjoutElectronique.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="299,5,541,89"/>
+<area shape="rect" id="Node000002" href="$AjoutElectronique_8h.html" title="Déclaration de la classe AjoutElectronique liée au formulaire d&#39;ajout d&#39;un produit électronique." alt="" coords="299,137,541,221"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="423,103,423,137,417,137,417,103"/>
+<area shape="rect" id="Node000003" href="$AjoutElectronique_8cpp.html" title="Implémentation des méthodes de la classe AjoutElectronique lié au formulaire associé" alt="" coords="5,269,248,353"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="316,229,220,272,218,267,314,224"/>
+<area shape="rect" id="Node000004" href="$Menu_8h.html" title="Déclaration de la classe Menu liée au formulaire d&#39;accueil Menu." alt="" coords="273,277,567,346"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="423,235,423,276,417,276,417,235"/>
+<area shape="rect" id="Node000008" href="$moc__AjoutElectronique_8cpp.html" title=" " alt="" coords="592,269,835,353"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="526,224,622,267,620,272,524,229"/>
+<area shape="rect" id="Node000005" href="$Menu_8cpp.html" title="Implémentation des méthodes de la classe Menu lié au formulaire associé" alt="" coords="32,401,275,485"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="340,354,238,404,236,399,338,350"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html" title="Programme principal pour lancer l&#39;affichage du formulaire principal Menu." alt="" coords="299,401,541,485"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="423,360,423,401,417,401,417,360"/>
+<area shape="rect" id="Node000007" href="$moc__Menu_8cpp.html" title=" " alt="" coords="565,401,808,485"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="502,350,604,399,602,404,500,354"/>
+</map>

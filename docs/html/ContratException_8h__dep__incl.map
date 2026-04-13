@@ -1,0 +1,42 @@
+<map id="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/TP3Sources/ContratException.h" name="/home/etudiant/Bureau/dossier partagé/TPs/TP3/tp3&#45;integration&#45;travail&#45;en&#45;quipe&#45;equipe14/TP3Sources/ContratException.h">
+<area shape="rect" id="Node000001" title="Hiérarchie de classe pour la gestion des erreurs par la théorie du contrat." alt="" coords="431,5,659,89"/>
+<area shape="rect" id="Node000002" href="$Menu_8h.html" title="Déclaration de la classe Menu liée au formulaire d&#39;accueil Menu." alt="" coords="246,673,541,742"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="419,83,366,107,318,139,274,178,244,214,226,255,220,310,220,445,224,479,233,513,248,545,267,576,310,629,353,671,349,674,306,633,263,579,244,548,228,515,218,481,215,445,215,310,221,253,239,211,270,174,314,135,363,102,417,78"/>
+<area shape="rect" id="Node000006" href="$ContratException_8cpp.html" title="Implantation de la classe ContratException et de ses héritiers." alt="" coords="683,137,911,221"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="638,93,719,135,717,140,636,98"/>
+<area shape="rect" id="Node000007" href="$Date_8cpp.html" title="Implantation de la classe Date." alt="" coords="935,137,1163,221"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="673,73,795,101,925,135,936,138,934,143,923,140,794,107,672,78"/>
+<area shape="rect" id="Node000008" href="$Produit_8h.html" title="Déclaration de la classe Produit et de ses méthodes." alt="" coords="431,137,659,221"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="548,103,548,137,543,137,543,103"/>
+<area shape="rect" id="Node000018" href="$Vetement_8cpp.html" title="Implémentation des méthodes de la classe Vetement." alt="" coords="306,401,534,485"/>
+<area shape="poly" id="edge22_Node000001_Node000018" title=" " alt="" coords="458,99,412,131,366,171,326,217,297,270,289,293,286,312,288,330,297,352,316,378,340,399,337,403,312,381,292,355,283,332,280,312,284,292,292,268,322,214,363,167,409,127,455,95"/>
+<area shape="rect" id="Node000003" href="$Menu_8cpp.html" title="Implémentation des méthodes de la classe Menu lié au formulaire associé" alt="" coords="5,797,248,881"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="313,750,212,800,209,795,311,746"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Programme principal pour lancer l&#39;affichage du formulaire principal Menu." alt="" coords="272,797,515,881"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="396,756,396,797,391,797,391,756"/>
+<area shape="rect" id="Node000005" href="$moc__Menu_8cpp.html" title=" " alt="" coords="539,797,781,881"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="476,746,577,795,575,800,473,750"/>
+<area shape="rect" id="Node000009" href="$Catalogue_8h.html" title="Déclaration de la classe Catalogue et de ses méthodes." alt="" coords="583,401,811,485"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="674,219,758,248,800,267,812,290,815,310,811,331,801,355,784,381,762,403,759,399,780,378,796,352,806,329,810,310,807,291,797,271,756,253,672,224"/>
+<area shape="rect" id="Node000014" href="$Electronique_8h.html" title="Déclaration de la classe Electronique et de ses méthodes." alt="" coords="862,269,1090,353"/>
+<area shape="poly" id="edge15_Node000008_Node000014" title=" " alt="" coords="673,219,843,267,863,272,861,278,842,272,672,224"/>
+<area shape="rect" id="Node000016" href="$Produit_8cpp.html" title="Implémentation des méthodes de la classe Produit." alt="" coords="306,269,534,353"/>
+<area shape="poly" id="edge18_Node000008_Node000016" title=" " alt="" coords="498,233,462,271,458,267,494,230"/>
+<area shape="rect" id="Node000017" href="$Vetement_8h.html" title="Déclaration de la classe Vetement et de ses méthodes." alt="" coords="558,269,786,353"/>
+<area shape="poly" id="edge19_Node000008_Node000017" title=" " alt="" coords="597,230,634,267,630,271,593,233"/>
+<area shape="poly" id="edge9_Node000009_Node000002" title=" " alt="" coords="571,481,475,511,440,525,422,535,403,567,393,604,390,640,392,672,386,673,385,640,388,603,398,565,418,531,437,520,473,506,569,476"/>
+<area shape="rect" id="Node000010" href="$SupprimerProduit_8h.html" title="Déclaration de la classe SupprimerProduit liée au formulaire de suppression d&#39;un produit." alt="" coords="684,533,927,617"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="742,494,773,531,769,535,738,498"/>
+<area shape="rect" id="Node000013" href="$Catalogue_8cpp.html" title="Implémentation des méthodes de la classe Catalogue." alt="" coords="431,533,659,617"/>
+<area shape="poly" id="edge14_Node000009_Node000013" title=" " alt="" coords="641,496,595,535,592,531,637,492"/>
+<area shape="poly" id="edge11_Node000010_Node000002" title=" " alt="" coords="672,621,500,675,499,670,670,616"/>
+<area shape="rect" id="Node000011" href="$SupprimerProduit_8cpp.html" title="Implémentation des méthodes de la classe SupprimerProduit lié au formulaire associé" alt="" coords="624,665,867,749"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="783,631,767,666,762,664,778,629"/>
+<area shape="rect" id="Node000012" href="$moc__SupprimerProduit_8cpp.html" title=" " alt="" coords="891,665,1133,749"/>
+<area shape="poly" id="edge13_Node000010_Node000012" title=" " alt="" coords="884,623,948,663,945,667,881,627"/>
+<area shape="poly" id="edge16_Node000014_Node000009" title=" " alt="" coords="877,361,786,404,784,399,875,357"/>
+<area shape="rect" id="Node000015" href="$Electronique_8cpp.html" title="Implémentation des méthodes de la classe Electronique." alt="" coords="862,401,1090,485"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="979,367,979,401,973,401,973,367"/>
+<area shape="poly" id="edge20_Node000017_Node000009" title=" " alt="" coords="685,366,692,400,687,401,680,367"/>
+<area shape="poly" id="edge21_Node000017_Node000018" title=" " alt="" coords="582,362,501,404,498,399,579,357"/>
+</map>
